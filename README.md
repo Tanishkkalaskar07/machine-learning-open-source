@@ -65,3 +65,4 @@ Also published on [Mybridge Publication](https://medium.mybridge.co)
 
 * [Amazing Swift Open Source UI Libraries for the Past Year (v.2019)](https://github.com/Mybridge/Amazing-Swift-UI-2019)
 
+Updated by Tanishk
